@@ -1,0 +1,19 @@
+server:
+  port: 8075
+  servlet:
+    context-path: /chatai
+
+spring:
+   application: 
+      name: chatai
+   datasource:
+      url: jdbc:postgresql://localhost:5432/chatai
+      username: admin
+      password: admin123
+
+   ai:
+      openai:
+        api-key: ${OPENAI_API_KEY}
+        chat:
+          options:
+            model: gpt-4.1-mini
